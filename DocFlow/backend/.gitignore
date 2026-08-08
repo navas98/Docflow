@@ -1,0 +1,14 @@
+node_modules/
+dist/
+
+.env
+!.env.example
+
+storage/documents/*
+!storage/documents/.gitkeep
+
+*.log
+npm-debug.log*
+
+coverage/
+.DS_Store
